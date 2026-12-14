@@ -8,7 +8,7 @@
       <a href="#top" class="flex items-center gap-2.5 font-heading text-[17px] font-bold text-ink">
         <img class="h-auto w-7" src="/logo/mark.png" alt="" aria-hidden="true" />
         <span class="flex flex-col leading-none">
-          <span>VAFAILL LTD.</span>
+          <span>VAFAILL LTD</span>
           <span class="mt-1 font-mono text-[10px] font-medium uppercase tracking-[0.12em] text-dim">Dev Labs</span>
         </span>
       </a>
