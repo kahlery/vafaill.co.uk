@@ -2,7 +2,7 @@
   // Add a photo per person in public/team/ and set `photo`, e.g. '/team/berkay.jpg'.
   // `role` is the profession shown under the name; `linkedin` is the full profile URL.
   const team: { name: string; role?: string; linkedin?: string; photo?: string }[] = [
-    { name: 'Berkay Aslan', role: 'Software Engineer', photo: '/team/berkay.jpg', linkedin: 'https://www.linkedin.com/in/berkay-aslan-dev/' },
+    { name: 'Berkay Aslan', role: 'AI Engineer', photo: '/team/berkay.jpg', linkedin: 'https://www.linkedin.com/in/berkay-aslan-dev/' },
     { name: 'Surel Hürriyetoğlu', role: 'Information Technology Engineer', photo: '/team/surel.jpg', linkedin: 'https://www.linkedin.com/in/surel-hurriyetoglu-56358439/' },
   ];
 

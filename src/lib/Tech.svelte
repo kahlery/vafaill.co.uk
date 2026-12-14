@@ -6,7 +6,10 @@
     { name: 'PyTorch', icon: 'pytorch' },
     { name: 'CUDA', icon: 'nvidia' },
     { name: 'Ollama', icon: 'ollama' },
-    { name: 'Cursor', icon: 'cursor' },
+    { name: 'MCP', icon: 'modelcontextprotocol' },
+    { name: 'LangChain', icon: 'langchain' },
+    { name: 'RAG', icon: 'rag' },
+    { name: 'scikit-learn', icon: 'scikitlearn' },
     { name: 'AWS', icon: 'aws' },
     { name: 'Cloudflare', icon: 'cloudflare' },
   ];
