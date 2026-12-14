@@ -15,7 +15,10 @@
   <div class="wrap flex h-11 items-center justify-between">
     <a href="#top" class="flex items-center gap-2.5 font-heading text-[17px] font-bold text-bg" onclick={closeMenu}>
       <img class="h-auto w-6 brightness-0 invert" src="/logo/mark.png" alt="" aria-hidden="true" />
-      <span>Vafaill</span>
+      <span class="flex flex-col leading-none">
+        <span class="text-[15px]">VAFAILL LTD.</span>
+        <span class="mt-[3px] font-mono text-[9px] font-medium uppercase tracking-[0.12em] text-bg/60">Dev Labs</span>
+      </span>
     </a>
 
     <nav class="flex gap-9 max-[860px]:hidden" aria-label="Primary">

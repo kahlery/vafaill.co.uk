@@ -7,7 +7,10 @@
     <div class="flex flex-col gap-3">
       <a href="#top" class="flex items-center gap-2.5 font-heading text-[17px] font-bold text-ink">
         <img class="h-auto w-7" src="/logo/mark.png" alt="" aria-hidden="true" />
-        <span>Vafaill</span>
+        <span class="flex flex-col leading-none">
+          <span>VAFAILL LTD.</span>
+          <span class="mt-1 font-mono text-[10px] font-medium uppercase tracking-[0.12em] text-dim">Dev Labs</span>
+        </span>
       </a>
       <p class="mt-1 max-w-[280px] text-[13px] text-dim">Products and AI systems, engineered in the UK and Europe.</p>
     </div>
