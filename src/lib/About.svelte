@@ -26,8 +26,8 @@
       </p>
     </div>
     <p class="-mt-8 mb-10 max-w-[640px] text-[13px] text-body">
-      We build and run our own SaaS products end to end — product design,
-      web and mobile apps, subscriptions and billing, and support — like
+      We build and run our own products end to end — product design,
+      web and mobile apps, billing and support — like
       Shiftra, the rota and clock-in app for UK hospitality. Alongside them
       we engineer applied AI: LLM agents and MCP integrations, RAG over real
       company data, and machine learning models, as in Devflare.
