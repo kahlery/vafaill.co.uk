@@ -2,8 +2,8 @@
   type Segment = [text: string, style: string];
 
   const stats: [key: string, value: string | number][] = [
-    ['products_live', 2],
-    ['in_development', 1],
+    ['products_live', 1],
+    ['in_beta', 1],
     ['years_building', 3],
   ];
 
@@ -75,7 +75,7 @@
           <path d="M25 0v30M0 15h50" stroke="#C8102E" stroke-width="6" />
         </g>
       </svg>
-      Software studio · UK &amp; Europe
+      AI development lab · UK &amp; Europe
     </p>
     <h1 class="max-w-[820px] text-[48px] max-[760px]:text-[32px]">
       We build software, platforms &amp; interactive products that people enjoy using.
@@ -83,7 +83,7 @@
     <div class="mt-8 grid grid-cols-[1.1fr_0.9fr] items-start gap-10 max-[760px]:grid-cols-1">
       <div>
         <p class="text-[15px] text-body max-[760px]:text-[13px]">
-          VAFAILL LTD is a UK-registered software house designing and engineering
+          VAFAILL LTD is a UK-registered AI development lab designing and engineering
           web portals, business systems, and interactive applications — from first
           sketch through to production.
         </p>

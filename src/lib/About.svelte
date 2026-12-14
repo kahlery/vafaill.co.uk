@@ -17,7 +17,7 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">About Vafaill</p>
-      <h2>A small studio, built for careful software</h2>
+      <h2>An AI development lab, built for careful software</h2>
       <p>
         VAFAILL LTD is a private limited company incorporated in England and
         Wales in July 2023, headquartered in London. We work as a compact,

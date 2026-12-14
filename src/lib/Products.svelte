@@ -9,17 +9,8 @@
     {
       name: 'Devflare',
       logo: '/logo/products/devflare.svg',
-      tagline: 'The game backend, ready on day 0: live API, database, analytics and dashboards.',
+      tagline: 'Turns team conversations into approved tasks and merged pull requests, with a human saying yes at every step. In private beta.',
       links: [{ label: 'Visit', href: 'https://devflare.dev' }],
-    },
-    {
-      name: 'Realm Hero: Kingdom Survival',
-      tagline: 'A survival strategy game, currently in development.',
-      // TODO: replace with the real store URLs
-      links: [
-        { label: 'iOS', href: '#' },
-        { label: 'Android', href: '#' },
-      ],
     },
   ];
 </script>
@@ -28,7 +19,7 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">What we've built</p>
-      <h2>Products from the studio</h2>
+      <h2>Products from the lab</h2>
       <p>
         We build, publish and run our own products end to end.
       </p>

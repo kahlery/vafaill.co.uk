@@ -4,16 +4,10 @@
     { name: 'Gemini', icon: 'googlegemini' },
     { name: 'Hugging Face', icon: 'huggingface' },
     { name: 'PyTorch', icon: 'pytorch' },
+    { name: 'CUDA', icon: 'nvidia' },
     { name: 'Ollama', icon: 'ollama' },
-    { name: 'NVIDIA', icon: 'nvidia' },
     { name: 'Cursor', icon: 'cursor' },
-    { name: 'Unity', icon: 'unity' },
-    { name: 'Blender', icon: 'blender' },
     { name: 'AWS', icon: 'aws' },
-    { name: 'Svelte', icon: 'svelte' },
-    { name: 'TypeScript', icon: 'typescript' },
-    { name: 'Vite', icon: 'vite' },
-    { name: 'Tailwind CSS', icon: 'tailwindcss' },
     { name: 'Cloudflare', icon: 'cloudflare' },
   ];
 </script>
