@@ -75,17 +75,17 @@
           <path d="M25 0v30M0 15h50" stroke="#C8102E" stroke-width="6" />
         </g>
       </svg>
-      AI development lab · UK &amp; Europe
+      SaaS &amp; AI development lab · UK &amp; Europe
     </p>
     <h1 class="max-w-[820px] text-[48px] max-[760px]:text-[32px]">
-      We build AI systems and agents that do real work.
+      We build SaaS products and AI systems that businesses run on.
     </h1>
     <div class="mt-8 grid grid-cols-[1.1fr_0.9fr] items-start gap-10 max-[760px]:grid-cols-1">
       <div>
         <p class="text-[15px] text-body max-[760px]:text-[13px]">
-          VAFAILL LTD is a UK-registered AI development lab designing and engineering
-          LLM agents, RAG systems and machine learning models — from first
-          prototype through to production.
+          VAFAILL LTD is a UK-registered development lab. We build and run our own
+          subscription software for real businesses, and put AI to work inside it
+          where it earns its place — from first prototype through to production.
         </p>
         <div class="mt-8 flex flex-wrap gap-4">
           <a href="#contact" class="btn btn-primary">Get in touch</a>
