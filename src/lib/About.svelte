@@ -53,7 +53,7 @@
 
     <div class="grid grid-cols-2 gap-6 pt-8 max-[600px]:grid-cols-1">
       {#each [
-        ['Registered office', 'Office 403, Screenworks<br />22 Highbury Grove, London N5 2ER'],
+        ['Registered office', '124 City Road<br />London EC1V 2NX'],
         ['Company number', '15031213'],
         ['Incorporated', '26 July 2023'],
         ['Jurisdiction', 'England &amp; Wales'],

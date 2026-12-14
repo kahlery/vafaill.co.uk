@@ -25,7 +25,7 @@
         Companies House filing ↗
       </a>
       <span>Company no. 15031213</span>
-      <span>Office 403, Screenworks, 22 Highbury Grove, London, N5 2ER</span>
+      <span>124 City Road, London, EC1V 2NX</span>
     </div>
   </div>
 
