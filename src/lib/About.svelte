@@ -17,19 +17,19 @@
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">About Vafaill</p>
-      <h2>An AI development lab, built for careful software</h2>
+      <h2>An AI development lab, built for careful engineering</h2>
       <p>
         VAFAILL LTD is a private limited company incorporated in England and
         Wales in July 2023, headquartered in London. We work as a compact,
-        senior team — which means fewer handoffs, more ownership, and
-        software that's actually maintained after launch.
+        senior team of AI engineers — fewer handoffs, more ownership, and
+        AI systems that keep working after launch.
       </p>
     </div>
     <p class="-mt-8 mb-10 max-w-[640px] text-[13px] text-body">
-      Our registered activities cover software publishing, interactive
-      and entertainment software, business and domestic applications, and
-      web portal development — giving us range across product types
-      without losing depth in any of them.
+      We design, train and ship applied AI: LLM agents and MCP
+      integrations, retrieval-augmented (RAG) systems over real company
+      data, and classical machine learning models — from GPU-accelerated
+      PyTorch work to production deployments on the cloud and the edge.
     </p>
 
     <ul class="mb-12 grid grid-cols-4 gap-5 max-[760px]:grid-cols-2">

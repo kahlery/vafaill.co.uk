@@ -9,7 +9,7 @@
         <img class="h-auto w-7" src="/logo/mark.png" alt="" aria-hidden="true" />
         <span>Vafaill</span>
       </a>
-      <p class="mt-1 max-w-[280px] text-[13px] text-dim">Software, platforms and interactive products, engineered in the UK and Europe.</p>
+      <p class="mt-1 max-w-[280px] text-[13px] text-dim">AI systems and agents, engineered in the UK and Europe.</p>
     </div>
 
     <div class="flex flex-col gap-3 text-[13px] text-dim">
