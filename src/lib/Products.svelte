@@ -14,7 +14,7 @@
     },
     {
       name: 'UK Company',
-      logo: '',
+      logo: '/logo/products/uk-company.svg',
       tagline: 'A Claude Code plugin that acts as a virtual accountant for UK limited companies: bookkeeping, tax, VAT, payroll and Companies House filings, with every deadline on your calendar. Open source.',
       links: [{ label: 'GitHub', href: 'https://github.com/kahlery/uk-company-plugin' }],
     },
