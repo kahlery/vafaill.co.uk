@@ -12,6 +12,12 @@
       tagline: 'Turns team conversations into approved tasks and merged pull requests, with a human saying yes at every step. In private beta.',
       links: [{ label: 'Visit', href: 'https://devflare.dev' }],
     },
+    {
+      name: 'UK Company',
+      logo: '',
+      tagline: 'A Claude Code plugin that acts as a virtual accountant for UK limited companies: bookkeeping, tax, VAT, payroll and Companies House filings, with every deadline on your calendar. Open source.',
+      links: [{ label: 'GitHub', href: 'https://github.com/kahlery/uk-company-plugin' }],
+    },
   ];
 </script>
 
