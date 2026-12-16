@@ -3,7 +3,7 @@
     {
       name: 'Shiftra',
       logo: '/logo/products/shiftra.png',
-      tagline: 'Workforce management for shift-based teams.',
+      tagline: 'Staff rotas, clock-ins and food safety checks for UK hospitality teams. Staff clock in from any device, and managers schedule shifts across every branch and export payroll-ready reports.',
       links: [{ label: 'Visit', href: 'https://shiftra.one' }],
     },
     {
