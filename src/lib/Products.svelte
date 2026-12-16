@@ -2,18 +2,21 @@
   const products = [
     {
       name: 'Shiftra',
+      status: 'Live',
       logo: '/logo/products/shiftra.png',
       tagline: 'Staff rotas, clock-ins and food safety checks for UK hospitality teams. Staff clock in from any device, and managers schedule shifts across every branch and export payroll-ready reports.',
       links: [{ label: 'Visit', href: 'https://shiftra.one' }],
     },
     {
       name: 'Devflare',
+      status: 'Private beta',
       logo: '/logo/products/devflare.svg',
-      tagline: 'Turns team conversations into approved tasks and merged pull requests, with a human saying yes at every step. In private beta.',
+      tagline: 'Turns team conversations into approved tasks and merged pull requests, with a human saying yes at every step.',
       links: [{ label: 'Visit', href: 'https://devflare.dev' }],
     },
     {
       name: 'UK Company',
+      status: 'Beta',
       logo: '/logo/products/uk-company.svg',
       tagline: 'A Claude Code plugin that acts as a virtual accountant for UK limited companies: bookkeeping, tax, VAT, payroll and Companies House filings, with every deadline on your calendar. Open source.',
       links: [{ label: 'GitHub', href: 'https://github.com/kahlery/uk-company-plugin' }],
@@ -56,6 +59,10 @@
                   <div>
                     <div class="flex flex-wrap items-center gap-2">
                       <span class="font-heading text-[15px] font-semibold text-ink">{product.name}</span>
+                      <span class={['inline-flex items-center gap-1.5 rounded-full px-2 py-0.5 text-[11px] font-semibold', product.status === 'Live' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700']}>
+                        <span class={['size-1.5 rounded-full', product.status === 'Live' ? 'bg-emerald-500' : 'bg-amber-500']} aria-hidden="true"></span>
+                        {product.status}
+                      </span>
                     </div>
                     <p class="mt-0.5 text-[13px] text-ink">{product.tagline}</p>
                   </div>
