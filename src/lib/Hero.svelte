@@ -2,7 +2,7 @@
   type Segment = [text: string, style: string];
 
   const stats: [key: string, value: string | number][] = [
-    ['products_live', 1],
+    ['products_live', 2],
     ['in_beta', 1],
     ['years_building', 3],
   ];
