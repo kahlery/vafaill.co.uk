@@ -18,6 +18,12 @@
       tagline: 'A Claude Code plugin that acts as a virtual accountant for UK limited companies: bookkeeping, tax, VAT, payroll and Companies House filings, with every deadline on your calendar. Open source.',
       links: [{ label: 'Visit', href: 'https://ukcompany.vafaill.co.uk' }],
     },
+    {
+      name: 'Stepnest',
+      logo: '/logo/products/stepnest.png',
+      tagline: 'A calm goal app for Android: each goal becomes a place on your own small floating island, and every small step you finish builds a little more of it. No ads, no tracking, no streaks.',
+      links: [{ label: 'Visit', href: '/stepnest/' }],
+    },
   ];
 </script>
 
